@@ -1,0 +1,24 @@
+# Build artifacts
+.build/
+PasteClone.app/
+*.dmg
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# IDE
+.vscode/
+.idea/
+
+# Swift Package Manager
+.swiftpm/
+Packages/
+Package.resolved
